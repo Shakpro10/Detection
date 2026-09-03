@@ -255,7 +255,7 @@ The training configuration uses the Roboflow dataset loader and YOLO-format boun
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<repository-name>.git
+git clone https://github.com/Shakpro10/WEAPONS-DETECTION.git
 cd <repository-name>
 ```
 
